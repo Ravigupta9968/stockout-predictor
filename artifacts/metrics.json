@@ -1,0 +1,18 @@
+{
+  "best_iteration": 132,
+  "optimal_threshold": 0.74,
+  "test_roc_auc": 0.995,
+  "test_pr_auc": 0.9154,
+  "test_precision_at_opt": 0.7225,
+  "test_recall_at_opt": 0.9079,
+  "test_f1_at_opt": 0.8047,
+  "test_loss_default_050_inr": 11833.0,
+  "test_loss_optimized_inr": 10331.5,
+  "net_rupee_savings_on_test": 1501.5,
+  "confusion_matrix": {
+    "tn": 11590,
+    "fp": 106,
+    "fn": 28,
+    "tp": 276
+  }
+}
